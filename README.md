@@ -1,1 +1,2 @@
-MSc student at Trinity College Dublin
+MSc Computer Science @ Trinity College Dublin
+Associate Software Development Engineer @ Workday
